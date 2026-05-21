@@ -14,5 +14,15 @@ npm run build
 ```bash
 npm run dev          # run from source
 npm start            # run built output
-node dist/index.js --help
+npm test             # run tests
+```
+
+### Commands
+
+```bash
+demo greet                       # Hello, world!
+demo greet --name Gowtham        # Hello, Gowtham!
+demo greet --name Gowtham --shout
+demo --version
+demo --help
 ```
